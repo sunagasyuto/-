@@ -1,0 +1,6 @@
+{
+  "name": "埼玉・新潟丸山建設 工事原価請求書処理システム",
+  "description": "埼玉丸山建設・新潟丸山建設の工事原価請求書PDF読取、支払管理、帳票出力、銀行振込検証を一元化する経理担当者向け社内システム",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
